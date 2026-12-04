@@ -4,7 +4,7 @@ Builder and independent researcher. I ship AI developer tools, LLM-ready data ar
 
 ### Featured: AskCursor
 
-**[AskCursor](https://github.com/AppleLamps/cursor-chat)** is a self-hostable Next.js app for working against your GitHub repos with Cursor cloud agents, built on the Cursor SDK.
+**[AskCursor](https://github.com/AppleLamps/cursor-chat)** ([live app](https://cursor-chat-sigma.vercel.app)) is a self-hostable Next.js app for working against your GitHub repos with Cursor cloud agents, built on the Cursor SDK.
 
 - **Three modes:** Ask (read-only Q&A), Plan (SDK plan mode), and Implement (guarded code changes that open a pull request automatically)
 - **Bring your own key:** one-click Cursor browser sign-in or a pasted key; credentials stay in session storage and are never persisted server-side
